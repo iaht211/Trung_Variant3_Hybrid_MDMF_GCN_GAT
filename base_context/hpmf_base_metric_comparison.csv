@@ -1,0 +1,6 @@
+scenario,model,auc,aupr,f1,accuracy,precision,recall,specificity,source
+PCACFMDA datasets495 / no-leak baseline,PCACFMDA-no-leak,0.8966,0.8999,0.8304,0.8375,0.8673,0.7969,0.8781,outputs/pcacfmda_fair_protocol/metrics/mean_std_results.csv
+PCACFMDA datasets495 / HPMF base no-leak,Baseline-Feature,0.9229,0.9218,0.8427,0.8457,0.8595,0.8267,0.8646,outputs/pcacfmda_data/metrics/mean_std_results.csv
+PCACFMDA datasets495 / HPMF base no-leak,+ Graph,0.9262,0.9263,0.8419,0.8446,0.8570,0.8309,0.8582,outputs/pcacfmda_data/metrics/mean_std_results.csv
+PCACFMDA datasets495 / HPMF base no-leak,+ PairGate,0.9241,0.9235,0.8476,0.8487,0.8529,0.8433,0.8541,outputs/pcacfmda_data/metrics/mean_std_results.csv
+PCACFMDA datasets495 / HPMF base no-leak,Full HPMF-MDA,0.9256,0.9242,0.8488,0.8392,0.8014,0.9024,0.7761,outputs/pcacfmda_data/metrics/mean_std_results.csv

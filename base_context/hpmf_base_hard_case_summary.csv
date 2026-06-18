@@ -1,0 +1,16 @@
+model,case,aupr,f1,precision,recall,specificity
+PCACFMDA-no-leak,low_miRNA,0.3520,0.1374,0.6833,0.0766,0.9944
+PCACFMDA-no-leak,low_disease,0.3724,0.1899,0.5494,0.1161,0.9893
+PCACFMDA-no-leak,low_pair,0.3577,0.1670,0.6260,0.0967,0.9902
+Baseline-Feature,low_miRNA,0.6422,0.6112,0.6569,0.5721,0.9505
+Baseline-Feature,low_disease,0.5343,0.3545,0.7232,0.2398,0.9886
+Baseline-Feature,low_pair,0.5923,0.5193,0.6757,0.4239,0.9649
++ Graph,low_miRNA,0.6801,0.6230,0.7218,0.5708,0.9581
++ Graph,low_disease,0.5416,0.3622,0.7191,0.2614,0.9822
++ Graph,low_pair,0.6242,0.5249,0.7099,0.4357,0.9658
++ PairGate,low_miRNA,0.6502,0.6316,0.7054,0.5744,0.9621
++ PairGate,low_disease,0.5429,0.4516,0.6548,0.3479,0.9767
++ PairGate,low_pair,0.6054,0.5588,0.6865,0.4740,0.9636
+Full HPMF-MDA,low_miRNA,0.6563,0.6658,0.6550,0.6788,0.9413
+Full HPMF-MDA,low_disease,0.5562,0.4903,0.5371,0.4593,0.9485
+Full HPMF-MDA,low_pair,0.6217,0.5929,0.6059,0.5820,0.9349

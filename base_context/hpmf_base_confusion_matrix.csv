@@ -1,0 +1,6 @@
+model,tp,tn,fp,fn,source
+PCACFMDA-no-leak,4327,4768,662,1103,outputs/pcacfmda_fair_protocol/metrics/predictions_PCACFMDA_no_leak_fold_*.csv
+Baseline-Feature,4489,4695,735,941,outputs/pcacfmda_data/metrics/predictions_Baseline-Feature_fold_*.csv
++ Graph,4512,4660,770,918,outputs/pcacfmda_data/metrics/predictions_plus_Graph_fold_*.csv
++ PairGate,4579,4638,792,851,outputs/pcacfmda_data/metrics/predictions_plus_PairGate_fold_*.csv
+Full HPMF-MDA,4900,4214,1216,530,outputs/pcacfmda_data/metrics/predictions_Full_HPMF-MDA_fold_*.csv
